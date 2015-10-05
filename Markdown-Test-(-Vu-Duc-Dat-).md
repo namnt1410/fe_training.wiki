@@ -16,9 +16,6 @@
 3. List 3
 4. List 4
 
-----
-
-[Google](http://google.co.jp "Search by Google")
 
 * * * 
 ***
@@ -34,3 +31,7 @@
 | be         |          be |      be      |
 | left       |       right |    center    |
 | aligned    |     aligned |    aligned   |
+
+----
+
+[Google](http://google.co.jp "Search by Google")
