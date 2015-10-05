@@ -2,11 +2,14 @@
 ## This is header2
 ###### This is hedader6
 
+----
+
 * List 1 
 * List 2
 * List 3
 * List 4
-* * *
+
+----
 
 1. List 1 
 2. List 2
