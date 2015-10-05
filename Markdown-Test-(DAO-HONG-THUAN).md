@@ -39,3 +39,6 @@
 | be         |           be|      be      |
 | left       |         left|     left     |
 | aligned    |      aligned|   aligned    | 
+
+「リンクテスト」（ＵＲＬ　”タイトル”）
+『Ｇｏｏｇｌｅ』（http://google.co.jp　”Ｇｏｏｇｌｅ　で検索する”）　
