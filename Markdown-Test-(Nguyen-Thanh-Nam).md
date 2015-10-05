@@ -6,7 +6,8 @@
 * List 2
 * List 3
 * List 4
-* * *
+
+----
 
 1. List 1 
 2. List 2
@@ -27,3 +28,7 @@
 | be         |          be |      be      |
 | left       |       right |    center    |
 | aligned    |     aligned |    aligned   |
+
+----
+
+[Google](http://google.co.jp "Search by Google")
