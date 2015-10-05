@@ -35,3 +35,7 @@
 |:-----------|------------:|:------------:|
 | This       |        This |     This     |
 | Column     |       column|    Column    |
+| Will       |         will|     will     |
+| be         |           be|      be      |
+| left       |         left|     left     |
+| aligned    |      aligned|   aligned    | 
