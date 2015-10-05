@@ -31,4 +31,4 @@
 - - -
 
 
-[Google](http://google.co.jp"Google で検索する")
+[Google](http://google.co.jp "Google で検索する")
