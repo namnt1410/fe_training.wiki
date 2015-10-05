@@ -29,3 +29,6 @@
 
 
 - - -
+
+
+[Google](http://google.co.jp"Google で検索する")
