@@ -33,5 +33,5 @@
 
 | Left align | Right align | Center align |
 |:-----------|------------:|:------------:|
-| This       |        This:|     This     |
+| This       |        This |     This     |
 | Column     |       column|    Column    |
