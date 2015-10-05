@@ -40,5 +40,5 @@
 | left       |         left|     left     |
 | aligned    |      aligned|   aligned    | 
 
-「リンクテスト」（ＵＲＬ　”タイトル”）
+「リンクテスト」（ＵＲＬ　”タイトル”）<br>
 『Ｇｏｏｇｌｅ』（http://google.co.jp　”Ｇｏｏｇｌｅ　で検索する”）　
