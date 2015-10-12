@@ -14,5 +14,4 @@
 　　* パスワードの変更。<br>
 　　* メールアドレスの変更。<br>
 #５. 　定義。
-    [20112166　　グェン。ヴァン。トゥ]
-[[20112166　　グェン。ヴァン。トゥ]](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)[[20112166　　グェン。ヴァン。トゥ]](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)[[20112166　　グェン。ヴァン。トゥ]](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)[[20112166　　グェン。ヴァン。トゥ]](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)[[20112166　　グェン。ヴァン。トゥ]](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)[[20112166　　グェン。ヴァン。トゥ]](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)(https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)
+[20112166-グェン。ヴァン。トゥ](https://github.com/tunv/fe_training/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9--Nguyen-Van-Tu)
