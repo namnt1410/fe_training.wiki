@@ -8,3 +8,4 @@
 | ユーザーID     |      user_id |    varchar(30)    |NOT NULL||FK|
 | 記述         |          log_data |     varchar(200)      |NOT NULL||
 | タイム        |    created_at    |     datetime     |NOT NULL|||
+| タイム        |    updated_at    |     datetime     |NOT NULL|||
